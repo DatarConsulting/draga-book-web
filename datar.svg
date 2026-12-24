@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="-352 -13.5 704 704" role="img" aria-label="Datar Consulting">
+  <title>Datar Consulting</title>
+  <g fill="none" stroke="#000000" stroke-width="6.4" stroke-linejoin="round">
+    <path d="M0 3 L329 405.5 H-329 Z"/>
+    <path d="M0 62.5 L235.5 498.5 H-235.5 Z"/>
+    <path d="M0 152 L99.75 368 H-99.75 Z"/>
+    <path d="M0 218.5 L148.5 562.5 H-148.5 Z"/>
+    <path d="M0 674 L313.75 218.5 H-313.75 Z"/>
+    <path d="M0 562.5 L210.75 152 H-210.75 Z"/>
+    <path d="M0 498.5 L112.5 271 H-112.5 Z"/>
+    <path d="M0 405.5 L70 303.5 H-70 Z"/>
+    <path d="M0 368 L172.5 62.5 H-172.5 Z"/>
+  </g>
+</svg>

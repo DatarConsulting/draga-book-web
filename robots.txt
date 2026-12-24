@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://draga.datar.fr/sitemap.xml
